@@ -6,7 +6,7 @@ from google import genai
 
 load_dotenv()
 
-client = genai.Client(api_key="AIzaSyDx07D0qMSD-8FzElTn_L-yH5gDNOiSs_4")
+client = genai.Client(api_key= KEY_HERE!)
 
 # TODO: Replace with the actual file path from your friend
 file_path = "document.sql"
